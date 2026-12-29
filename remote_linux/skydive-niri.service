@@ -1,0 +1,16 @@
+[Unit]
+Description=SkyDive Niri desktop bridge
+PartOf=graphical-session.target
+After=graphical-session-pre.target
+
+[Service]
+EnvironmentFile=%h/.config/skydive/remote.env
+ExecStart=/usr/bin/python %h/.local/lib/skydive/niri_agent.py
+TimeoutStopSec=5
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+UMask=0077
+
+[Install]
+WantedBy=graphical-session.target

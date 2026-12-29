@@ -1,0 +1,39 @@
+# Secrets & local runtime configs
+.env
+.env.local
+.env.*.local
+*.bak
+
+# Local databases, memory & logs
+memory/
+logs/
+*.log
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+
+# Large model weights, binaries & upstream clones
+models/
+bin/
+DeskDive/
+skyduplex-repo/
+
+# Legacy v1 scratch scripts
+skydive.toml
+skyduplex_win.py
+start_skydive.ps1
+start_skyduplex.ps1
+
+# Python & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
